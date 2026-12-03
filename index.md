@@ -13,6 +13,7 @@
 - [Grid Demo](12-grid)
 - [Character in Grid](15-character)
 - [Walker OOP](18-walker)
+- [Connected Nodes](21-nodes)
 
 ## Projects
 - [World](world)
